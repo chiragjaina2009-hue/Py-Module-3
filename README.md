@@ -1,4 +1,4 @@
-## YUVARAJ K (26018161)
+## ANKIT SINGH S (26016361)
 
 # 1. List Operations in Python: Sum of List Items
 
