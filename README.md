@@ -1,4 +1,4 @@
-## ANKIT SINGH S (26016361)
+## A Chirag jain (260108847)
 
 # 1. List Operations in Python: Sum of List Items
 
